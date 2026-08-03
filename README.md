@@ -58,11 +58,9 @@ Make sure you add the following key to Info.plist for iOS
 <string>Add your description here</string>
 ```
 and if you will use permission_handler library go to Podfile
-and after `flutter_additional_ios_build_settings` add the following
-Note: I added EXCLUDED_ARCHS to make it work on macOS Intel devices
+and after `flutter_additional_ios_build_settings` add the following. Note this is not needed if your app is migrated to Swift Package Manager
 ``` 
  target.build_configurations.each do |config|
-    config.build_settings["EXCLUDED_ARCHS[sdk=iphonesimulator*]"] = "x86_64"
     config.build_settings["GCC_PREPROCESSOR_DEFINITIONS"] ||= [
        "$(inherited)",
 

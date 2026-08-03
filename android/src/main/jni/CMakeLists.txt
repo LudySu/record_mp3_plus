@@ -1,7 +1,8 @@
 cmake_minimum_required(VERSION 3.10)
 project(mp3lame C)
 
-set(LAME_DIR ${CMAKE_CURRENT_SOURCE_DIR}/lame_3.99.5_libmp3lame)
+# LAME lives at the package root so Android and iOS share one copy of the source.
+set(LAME_DIR ${CMAKE_CURRENT_SOURCE_DIR}/../../../../lame_3.99.5_libmp3lame)
 
 add_library(mp3lame SHARED
     ${LAME_DIR}/bitstream.c

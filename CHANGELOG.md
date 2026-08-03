@@ -1,3 +1,9 @@
+## 1.6.0
+* Fix iOS builds on arm64 simulators (Apple Silicon, iOS 26+) by compiling LAME from source
+  instead of linking a prebuilt fat static library that only had an iOS-device arm64 slice
+* Remove the vendored `ios/Classes/Fat-Lame/lib/libmp3lame.a`; hosts no longer need
+  `EXCLUDED_ARCHS[sdk=iphonesimulator*] = arm64` in their Podfile
+
 ## 1.5.0
 * Fix 16k crash for Android 15 and 16
 * Update Gradle and plugin configurations
