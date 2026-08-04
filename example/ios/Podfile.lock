@@ -1,41 +1,28 @@
 PODS:
-  - audioplayers_darwin (0.0.1):
-    - Flutter
   - Flutter (1.0.0)
-  - path_provider_foundation (0.0.1):
+  - permission_handler_apple (9.3.0):
     - Flutter
-    - FlutterMacOS
-  - permission_handler_apple (9.1.1):
-    - Flutter
-  - record_mp3_plus (0.0.1):
+  - record_mp3_plus (1.6.0):
     - Flutter
 
 DEPENDENCIES:
-  - audioplayers_darwin (from `.symlinks/plugins/audioplayers_darwin/ios`)
   - Flutter (from `Flutter`)
-  - path_provider_foundation (from `.symlinks/plugins/path_provider_foundation/darwin`)
   - permission_handler_apple (from `.symlinks/plugins/permission_handler_apple/ios`)
   - record_mp3_plus (from `.symlinks/plugins/record_mp3_plus/ios`)
 
 EXTERNAL SOURCES:
-  audioplayers_darwin:
-    :path: ".symlinks/plugins/audioplayers_darwin/ios"
   Flutter:
     :path: Flutter
-  path_provider_foundation:
-    :path: ".symlinks/plugins/path_provider_foundation/darwin"
   permission_handler_apple:
     :path: ".symlinks/plugins/permission_handler_apple/ios"
   record_mp3_plus:
     :path: ".symlinks/plugins/record_mp3_plus/ios"
 
 SPEC CHECKSUMS:
-  audioplayers_darwin: 877d9a4d06331c5c374595e46e16453ac7eafa40
-  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
-  path_provider_foundation: 2b6b4c569c0fb62ec74538f866245ac84301af46
-  permission_handler_apple: e76247795d700c14ea09e3a2d8855d41ee80a2e6
-  record_mp3_plus: 95707b4f793bd88f3e0f7da7d6f6bb9e4b251ffe
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  permission_handler_apple: 4ed2196e43d0651e8ff7ca3483a069d469701f2d
+  record_mp3_plus: 4da13f58e07f320a0e2022b213343d7807c38d9e
 
-PODFILE CHECKSUM: 5d0d95b23e1e37de68cb17d85356fc98cb8df822
+PODFILE CHECKSUM: efb8b85225f99bb238b490f807bb3ae0fad6c64a
 
-COCOAPODS: 1.15.2
+COCOAPODS: 1.17.0
